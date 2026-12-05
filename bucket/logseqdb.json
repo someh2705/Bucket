@@ -1,10 +1,10 @@
 {
-    "version": "2.0.4.2346",
+    "version": "2.0.4.2348",
     "description": "A privacy-first platform for knowledge sharing and management (DB build)",
     "homepage": "https://logseq.com",
     "license": "AGPL-3.0-only",
-    "url": "https://github.com/someh2705/Bucket/releases/download/logseqdb-2.0.4.2346/Logseq-win-x64-2.0.4-alpha+nightly.20261204.zip",
-    "hash": "5e45833cca4aadbca957171dccb3d830729845f7f5c94cd8a0c60c2609683b23",
+    "url": "https://github.com/someh2705/Bucket/releases/download/logseqdb-2.0.4.2348/Logseq-win-x64-2.0.4.zip",
+    "hash": "13fc81b1f1f298a9135d67c19ca30431b88e26b88ca8becadb1bceaafcbe39d2",
     "shortcuts": [
         [
             "Logseq.exe",
